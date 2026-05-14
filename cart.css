@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #333;
+}
+
+/* Üst Menü */
+header {
+  display: flex;
+  justify-content: flex-end; /* Sağ köşeye hizalama */
+  align-items: center;
+  background: #97870d; /* Sarımsı renk */
+  padding: 15px 30px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+header nav a {
+  background: #fff; /* Beyaz arka plan */
+  color: #333;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  margin-left: 10px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+header nav a:hover {
+  background: #ddd;
+}
+
+/* Sayfa Başlığı */
+h1 {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 28px;
+  color: #333;
+}
+
+/* Sepet Boş Mesajı */
+.cart-empty {
+  display: flex;
+  flex-direction: column; /* Alt alta diz */
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  text-align: center;
+  font-size: 20px;
+  color: #333;
+}
+
+.cart-empty p {
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Alışverişe Başla Butonu */
+.start-shopping {
+  padding: 12px 20px;
+  background: #897a0b; 
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.start-shopping:hover {
+  background: #7a6a0a;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px 0;
+  background: #222;
+  color: #fff;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}

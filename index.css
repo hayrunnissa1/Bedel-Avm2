@@ -1,0 +1,315 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 30px;
+    background: #97870d;
+    color: #fff;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 50px;
+    height: auto;
+}
+
+.header-center {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.search-form {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    gap: 8px;
+}
+
+.search-form input {
+    flex: 1;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+.search-form button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #fff;
+    color: #333;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.cart-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    background: #fff;
+    color: #333;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.slayt-konteyner {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.slayt {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.slayt.aktif {
+    opacity: 1;
+}
+
+.home-content {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+#kampanya, #magazalar {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.sort-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.sort-section label {
+    font-weight: bold;
+    color: #333;
+}
+
+.sort-section select {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.filter-section {
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.filter-group {
+    margin-bottom: 14px;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #555;
+}
+
+.filter-group select,
+.filter-group input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.filter-group label input[type="radio"],
+.filter-group label input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.filter-section button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #97870d;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 10px;
+}
+
+.store-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.store-card {
+    background: #e8f0ff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.alt-bilgi {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #111;
+    color: #ddd;
+    text-align: center;
+    padding: 15px 20px;
+    z-index: 10;
+}
+
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background: #222;
+    color: #fff;
+    margin-top: 80px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+    .search-form {
+        width: 100%;
+    }
+}
+
+#magazalar {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.magaza-layout {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.filter-panel {
+    width: 220px;
+    min-width: 220px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 18px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    max-height: calc(100vh - 280px);
+    overflow-y: auto;
+}
+
+.products-panel {
+    flex: 1;
+}
+
+.filter-panel h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #333;
+}
+
+.filter-panel button {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 900px) {
+    .magaza-layout {
+        flex-direction: column;
+    }
+
+    .filter-panel {
+        width: 100%;
+        min-width: auto;
+        max-height: none;
+    }
+}
+
+.orta-alan {
+    max-width: 800px;
+    margin: 40px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.ana-icerik {
+    width: 100%;
+    max-width: 700px;
+    background-color: rgba(3, 3, 3, 0.7);
+    padding: 40px;
+    border-radius: 12px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+.giris_kutusu {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 15px;
+}
+
+.buton-grubu {
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.button_kutusu,
+.kaydol_kutusu {
+    width: 100%;
+    max-width: 100%;
+}
